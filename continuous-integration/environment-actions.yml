@@ -19,4 +19,6 @@ dependencies:
    - certifi>=2026.10.19
    - ca-certificates>=2026.10.19
    - pip>=26.2.2
-   - sgp4>=2.23
+   # The conda-forge build does not target Python 3.15 yet.
+   - pip:
+       - sgp4>=2.23
